@@ -64,6 +64,7 @@
 | [2000-reverse-prefix-of-word](https://github.com/KYogeshPandey/leetcode-tracker/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/KYogeshPandey/leetcode-tracker/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [3081-replace-question-marks-in-string-to-minimize-its-value](https://github.com/KYogeshPandey/leetcode-tracker/tree/main/3081-replace-question-marks-in-string-to-minimize-its-value/) | Medium |
+| [3582-generate-tag-for-video-caption](https://github.com/KYogeshPandey/leetcode-tracker/tree/main/3582-generate-tag-for-video-caption/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -210,6 +211,7 @@
 | [0867-transpose-matrix](https://github.com/KYogeshPandey/leetcode-tracker/tree/main/0867-transpose-matrix/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/KYogeshPandey/leetcode-tracker/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/KYogeshPandey/leetcode-tracker/tree/main/1929-concatenation-of-array/) | Easy |
+| [3582-generate-tag-for-video-caption](https://github.com/KYogeshPandey/leetcode-tracker/tree/main/3582-generate-tag-for-video-caption/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
